@@ -393,5 +393,15 @@
       <fhir:kind>IG</fhir:kind>
       <pubDate>Fri, 27 Nov 2026 10:55:23 +0000</pubDate>
     </item>
+    <item>
+      <title>de.gematik.epa#1.4.0</title>
+      <description>Implementation Guide ePA Basisfunktionalit&#228;ten Version 1.4.0</description>
+      <link>https://gematik.de/fhir/epa/1.4.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa/1.4.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Fri, 27 Nov 2026 14:20:28 +0000</pubDate>
+    </item>
   </channel>
 </rss>
