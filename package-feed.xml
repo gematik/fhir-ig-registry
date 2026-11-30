@@ -404,6 +404,16 @@
       <pubDate>Mon, 30 Nov 2026 09:51:48 +0000</pubDate>
     </item>
     <item>
+      <title>de.gematik.epa.mhd#1.2.0</title>
+      <description>Implementation Guide ePA MHD Service Version 1.2.0</description>
+      <link>https://gematik.de/fhir/epa-mhd/1.2.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa-mhd/1.2.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:12:53 +0000</pubDate>
+    </item>
+    <item>
       <title>de.gematik.erezept-workflow.r4#1.6.5</title>
       <description>E-Rezept Workflow 1.6.5</description>
       <link>https://gematik.de/fhir/erp/1.6.5/package.tgz</link>
