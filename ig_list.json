@@ -1097,6 +1097,16 @@
                     ],
                     "url": "https://gematik.de/fhir/epa-eps/1.0.0-ballot.1",
                     "description": "ePA European Patient Summary Implementation Guide Version 1.0.0-ballot.1"
+                },
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.0.0",
+                    "package": "de.gematik.epa.eps#1.0.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/epa-eps/1.0.0",
+                    "description": "ePA European Patient Summary Implementation Guide Version 1.0.0"
                 }
             ]
         },
