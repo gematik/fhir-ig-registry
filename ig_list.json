@@ -1129,6 +1129,26 @@
                     "description": "E-Rezept Workflow 1.6.5"
                 }
             ]
+        },
+        {
+            "name": "Implementation Guide MIO Laborbefund",
+            "category": "gematik",
+            "npm-name": "de.gematik.mio.lab",
+            "description": "Implementation Guide MIO Laborbefund",
+            "canonical": "https://gematik.de/fhir/mio-lab",
+            "ci-build": "https://gematik.de/fhir/mio-lab/build",
+            "editions": [
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.0.0",
+                    "package": "de.gematik.mio.lab#1.0.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/mio-lab/1.0.0",
+                    "description": "Implementation Guide MIO Laborbefund Version 1.0.0"
+                }
+            ]
         }
     ]
 }
