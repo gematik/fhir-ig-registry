@@ -4,7 +4,7 @@
     <description>FHIR Implementation Guides published by gematik GmbH.</description>
     <link>https://gematik.de/fhir/</link>
     <generator>gematik GmbH</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:40:48 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:40:21 +0000</lastBuildDate>
     <atom:link href="https://gemspec.gematik.de/ig/fhir/package-feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Fri, 01 Aug 2025 12:44:15 +0000</pubDate>
     <language>en</language>
@@ -432,6 +432,16 @@
       <fhir:version>4.0.1</fhir:version>
       <fhir:kind>IG</fhir:kind>
       <pubDate>Mon, 30 Nov 2026 14:16:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>de.gematik.mio.lab#1.0.0</title>
+      <description>Implementation Guide MIO Laborbefund Version 1.0.0</description>
+      <link>https://gematik.de/fhir/mio-lab/1.0.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/mio-lab/1.0.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 01 Dec 2026 09:40:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
