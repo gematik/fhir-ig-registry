@@ -4,7 +4,7 @@
     <description>FHIR Implementation Guides published by gematik GmbH.</description>
     <link>https://gematik.de/fhir/</link>
     <generator>gematik GmbH</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 08:40:48 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:25:48 +0100</lastBuildDate>
     <atom:link href="https://gemspec.gematik.de/ig/fhir/package-feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Fri, 01 Aug 2025 12:44:15 +0000</pubDate>
     <language>en</language>
@@ -364,6 +364,16 @@
       <pubDate>Wed, 25 Nov 2026 09:31:00 +0100</pubDate>
     </item>
     <item>
+      <title>de.gematik.terminology#1.1.0</title>
+      <description>Implementation Guide TI Terminology Version 1.1.0</description>
+      <link>https://gematik.de/fhir/terminology/1.1.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/terminology/1.1.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Fri, 27 Nov 2026 10:55:23 +0000</pubDate>
+    </item>
+    <item>
       <title>de.gematik.ti#1.5.0</title>
       <description>TI Common Version 1.5.0</description>
       <link>https://gematik.de/fhir/ti/1.5.0/package.tgz</link>
@@ -374,6 +384,46 @@
       <pubDate>Fri, 27 Nov 2026 12:50:18 +0100</pubDate>
     </item>
     <item>
+      <title>de.gematik.epa#1.4.0</title>
+      <description>Implementation Guide ePA Basisfunktionalit&#228;ten Version 1.4.0</description>
+      <link>https://gematik.de/fhir/epa/1.4.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa/1.4.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Fri, 27 Nov 2026 14:20:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>de.gematik.epa.medication#1.4.0</title>
+      <description>Implementation Guide ePA Medication Service Version 1.4.0</description>
+      <link>https://gematik.de/fhir/epa-medication/1.4.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa-medication/1.4.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 09:51:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>de.gematik.epa.mhd#1.2.0</title>
+      <description>Implementation Guide ePA MHD Service Version 1.2.0</description>
+      <link>https://gematik.de/fhir/epa-mhd/1.2.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa-mhd/1.2.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:12:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>de.gematik.epa.eps#1.0.0</title>
+      <description>ePA European Patient Summary Implementation Guide Version 1.0.0</description>
+      <link>https://gematik.de/fhir/epa-eps/1.0.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/epa-eps/1.0.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 14:16:42 +0000</pubDate>
+    </item>
+    <item>
       <title>de.gematik.erezept-workflow.r4#1.6.5</title>
       <description>E-Rezept Workflow 1.6.5</description>
       <link>https://gematik.de/fhir/erp/1.6.5/package.tgz</link>
@@ -382,6 +432,16 @@
       <fhir:version>4.0.1</fhir:version>
       <fhir:kind>IG</fhir:kind>
       <pubDate>Tue, 01 Dec 2026 08:40:48 +0100</pubDate>
+    </item>
+    <item>
+      <title>de.gematik.mio.lab#1.0.0</title>
+      <description>Implementation Guide MIO Laborbefund Version 1.0.0</description>
+      <link>https://gematik.de/fhir/mio-lab/1.0.0/package.tgz</link>
+      <guid isPermaLink="true">https://gematik.de/fhir/mio-lab/1.0.0/package.tgz</guid>
+      <dc:creator>gematik GmbH</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 01 Dec 2026 09:40:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

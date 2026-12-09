@@ -287,6 +287,16 @@
                     ],
                     "url": "https://gematik.de/fhir/epa/1.4.0-ballot.1",
                     "description": "Implementation Guide ePA Basisfunktionalitäten Version 1.4.0-ballot.1"
+                },
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.4.0",
+                    "package": "de.gematik.epa#1.4.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/epa/1.4.0",
+                    "description": "Implementation Guide ePA Basisfunktionalitäten Version 1.4.0"
                 }
             ]
         },
@@ -417,6 +427,16 @@
                     ],
                     "url": "https://gematik.de/fhir/terminology/1.1.0-ballot.2",
                     "description": "Implementation Guide TI Terminology Version 1.1.0-ballot.2"
+                },
+                {
+                    "name": "TI",
+                    "ig-version": "1.1.0",
+                    "package": "de.gematik.terminology#1.1.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/terminology/1.1.0",
+                    "description": "Implementation Guide TI Terminology Version 1.1.0"
                 }
             ]
         },
@@ -569,7 +589,7 @@
                     "description": "Implementation Guide ePA Medication Service Version 1.3.5"
                 },
                 {
-                    "name": "ePA 3.1.3",
+                    "name": "ePA 3.2.0 (ePA 27)",
                     "ig-version": "1.4.0-ballot.1",
                     "package": "de.gematik.epa.medication#1.4.0-ballot.1",
                     "fhir-version": [
@@ -577,6 +597,16 @@
                     ],
                     "url": "https://gematik.de/fhir/epa-medication/1.4.0-ballot.1",
                     "description": "Implementation Guide ePA Medication Service Version 1.4.0-ballot.1"
+                },
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.4.0",
+                    "package": "de.gematik.epa.medication#1.4.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/epa-medication/1.4.0",
+                    "description": "Implementation Guide ePA Medication Service Version 1.4.0"
                 }
             ]
         },
@@ -657,6 +687,16 @@
                     ],
                     "url": "https://gematik.de/fhir/epa-mhd/1.2.0-ballot.1",
                     "description": "Implementation Guide ePA MHD Service Version 1.2.0-ballot.1"
+                },
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.2.0",
+                    "package": "de.gematik.epa.mhd#1.2.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/epa-mhd/1.2.0",
+                    "description": "Implementation Guide ePA MHD Service Version 1.2.0"
                 }
             ]
         },
@@ -687,26 +727,6 @@
                     ],
                     "url": "https://gematik.de/fhir/erp-t-prescription/1.2.0",
                     "description": "Dieser IG Beschreibt Schnittstellen und Profile für den Datenaustauch des digitalen Durchschlag E-T-Rezept zwischen E-Rezept-Fachdienst und BfArM T-Register in Version 1.2.0"
-                }
-            ]
-        },
-        {
-            "name": "ePA Laboratory Report Implementation Guide",
-            "category": "gematik",
-            "npm-name": "de.gematik.epa.laboratory",
-            "description": "Implementation Guide ePA Laboratory Report",
-            "canonical": "https://gematik.de/fhir/epa-laboratory",
-            "ci-build": "https://gematik.de/fhir/epa-laboratory/build",
-            "editions": [
-                {
-                    "name": "ePA 3.2.0 (ePA 27)",
-                    "ig-version": "1.0.0-ballot.1",
-                    "package": "de.gematik.epa.laboratory#1.0.0-ballot.1",
-                    "fhir-version": [
-                        "4.0.1"
-                    ],
-                    "url": "https://gematik.de/fhir/epa-laboratory/1.0.0-ballot.1",
-                    "description": "ePA Laboratory Report Implementation Guide Version 1.0.0-ballot.1"
                 }
             ]
         },
@@ -1057,6 +1077,16 @@
                     ],
                     "url": "https://gematik.de/fhir/epa-eps/1.0.0-ballot.1",
                     "description": "ePA European Patient Summary Implementation Guide Version 1.0.0-ballot.1"
+                },
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.0.0",
+                    "package": "de.gematik.epa.eps#1.0.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/epa-eps/1.0.0",
+                    "description": "ePA European Patient Summary Implementation Guide Version 1.0.0"
                 }
             ]
         },
@@ -1077,6 +1107,26 @@
                     ],
                     "url": "https://gematik.de/fhir/erp/1.6.5",
                     "description": "E-Rezept Workflow 1.6.5"
+                }
+            ]
+        },
+        {
+            "name": "Implementation Guide MIO Laborbefund",
+            "category": "gematik",
+            "npm-name": "de.gematik.mio.lab",
+            "description": "Implementation Guide MIO Laborbefund",
+            "canonical": "https://gematik.de/fhir/mio-lab",
+            "ci-build": "https://gematik.de/fhir/mio-lab/build",
+            "editions": [
+                {
+                    "name": "ePA 3.2.0 (ePA 27)",
+                    "ig-version": "1.0.0",
+                    "package": "de.gematik.mio.lab#1.0.0",
+                    "fhir-version": [
+                        "4.0.1"
+                    ],
+                    "url": "https://gematik.de/fhir/mio-lab/1.0.0",
+                    "description": "Implementation Guide MIO Laborbefund Version 1.0.0"
                 }
             ]
         }
